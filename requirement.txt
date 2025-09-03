@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+google-generativeai
+requests
+pymongo
+pdfplumber
+pytesseract
+Pillow
+pdf2image
+python-dotenv
+tiktoken
+PyMuPDF
+langchain
+langchain-openai
